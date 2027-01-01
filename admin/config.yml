@@ -1,0 +1,71 @@
+backend:
+  name: github
+  repo: 81randallsstacey-sudo/crumb-of-color
+  branch: main
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+collections:
+  - name: "menu"
+    label: "Menu"
+    files:
+      - name: "menu"
+        label: "Menu"
+        file: "data/menu.json"
+        fields:
+          - label: "Categories"
+            name: "categories"
+            widget: "list"
+            fields:
+              - { label: "Category name", name: "name", widget: "string" }
+              - { label: "Note (optional)", name: "note", widget: "string", required: false }
+              - label: "Items"
+                name: "items"
+                widget: "list"
+                fields:
+                  - { label: "Item name", name: "name", widget: "string" }
+                  - { label: "Price (optional)", name: "price", widget: "string", required: false }
+              - { label: "Footer note (optional)", name: "footer", widget: "text", required: false }
+  - name: "events"
+    label: "Events"
+    files:
+      - name: "events"
+        label: "Events"
+        file: "data/events.json"
+        fields:
+          - label: "Events"
+            name: "events"
+            widget: "list"
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Date", name: "date", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false }
+              - { label: "Time", name: "time", widget: "string", required: false }
+              - { label: "Location", name: "location", widget: "string", required: false }
+              - label: "Type"
+                name: "type"
+                widget: "select"
+                options:
+                  - { label: "Hosted by Crumb of Color", value: "hosted" }
+                  - { label: "Vendor event I'm joining", value: "vendor" }
+              - { label: "Description", name: "description", widget: "text", required: false }
+              - { label: "Link (optional)", name: "link", widget: "string", required: false }
+  - name: "catalog"
+    label: "Catalog"
+    files:
+      - name: "catalog"
+        label: "Catalog"
+        file: "data/catalog.json"
+        fields:
+          - label: "Items"
+            name: "items"
+            widget: "list"
+            fields:
+              - label: "Category"
+                name: "category"
+                widget: "select"
+                options: ["Resin", "Couture Hand & Body Creams", "Plaster Paint Kits", "Jewelry", "Other"]
+                default: "Resin"
+              - { label: "Name", name: "name", widget: "string" }
+              - { label: "Price", name: "price", widget: "string", required: false }
+              - { label: "Photo", name: "photo", widget: "image", required: false }
+              - { label: "Description", name: "description", widget: "text", required: false }
+              - { label: "Available", name: "available", widget: "boolean", default: true }
