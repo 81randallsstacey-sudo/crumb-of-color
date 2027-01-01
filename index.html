@@ -186,7 +186,7 @@ footer{text-align:center;padding:1.5rem 1rem 2.5rem;font-weight:900}
 
 <section id="catalog">
 <h2>Catalog</h2>
-<p>Handmade pieces, organized by category — resin, couture hand and body creams, plaster paint kits, jewelry, and more as I add them. Pieces come and go as they're made and sold — check back for what's available.</p>
+<p>Handmade pieces, organized by category — resin, couture hand and body creams, plaster paint kits, jewelry, custom pin buttons for your clothing or backpack, stickers, and coloring books, journals, and planners I design, print, and bind. Pieces come and go as they're made and sold — check back for what's available.</p>
 <div id="catalog-list"><p>Loading catalog…</p></div>
 </section>
 
@@ -308,7 +308,7 @@ load('data/events.json',function(d){
 load('data/catalog.json',function(d){
   var items=d.items||[];
   if(!items.length){document.getElementById('catalog-list').innerHTML='<p>New pieces are on the way — check back soon, or <a href="https://m.me/61562656752932">message me about a custom piece</a>.</p>';return}
-  var order=['Resin','Couture Hand & Body Creams','Plaster Paint Kits','Jewelry','Other'];
+  var order=['Resin','Couture Hand & Body Creams','Plaster Paint Kits','Jewelry','Buttons & Stickers','Coloring Books, Journals & Planners','Other'];
   var groups={};
   items.forEach(function(i){var c=i.category||'Other';(groups[c]=groups[c]||[]).push(i)});
   var cats=order.filter(function(c){return groups[c]}).concat(Object.keys(groups).filter(function(c){return order.indexOf(c)<0}));
