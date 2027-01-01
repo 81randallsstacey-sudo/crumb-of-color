@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crumb of Color — Camdenton, Missouri</title>
+<meta name="description" content="Crumb of Color: people first design. Home-based bakery, resin art, and Open Studio Sessions with Velveeta Bohemme in Camdenton, Missouri.">
+<style>
+:root{
+--black:#000;--white:#fff;
+--red:#ff2a2a;--orange:#ff7a00;--yellow:#ffe600;--green:#39ff14;--teal:#00e5c7;--blue:#00aaff;--purple:#a020f0;--pink:#ff1493;--hotpink:#ff2e9a;
+--rainbow:linear-gradient(90deg,#ff2a2a,#ff7a00,#ffe600,#39ff14,#00cfff,#7b2fff,#ff1493);
+--display:"Arial Rounded MT Bold","Helvetica Rounded","Arial Black","Segoe UI",system-ui,sans-serif;
+--body:"Arial Rounded MT Bold","Helvetica Rounded","Segoe UI",system-ui,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--body);font-size:19px;font-weight:700;line-height:1.55;color:var(--white);background:var(--black)}
+a{color:#4dd8ff}a:hover{color:#ffe600}
+a:focus-visible,button:focus-visible{outline:4px solid var(--yellow);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px;color:#000}.skip:focus{left:1rem;top:1rem;background:var(--yellow);padding:.5rem;z-index:9}
+header{text-align:center;padding:1.5rem 1rem .5rem}
+.brand-arch{width:min(680px,96vw);height:auto;display:block;margin:0 auto}
+.brand-strip{width:min(520px,92vw);height:auto;display:block;margin:.4rem auto}
+.brand-custom{width:min(760px,96vw);height:auto;display:block;margin:.6rem auto}
+
+nav{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;padding:.9rem .75rem}
+nav a{text-decoration:none;font-family:var(--display);font-weight:900;letter-spacing:.02em;padding:.5rem 1rem;border:3px solid var(--hotpink);border-radius:999px;background:#000;color:#fff;box-shadow:0 0 10px rgba(255,20,147,.45)}
+nav a:nth-child(2){border-color:var(--blue);box-shadow:0 0 10px rgba(0,170,255,.45)}
+nav a:nth-child(3){border-color:var(--green);box-shadow:0 0 10px rgba(57,255,20,.35)}
+nav a:nth-child(4){border-color:var(--purple);box-shadow:0 0 10px rgba(160,32,240,.5)}
+nav a:nth-child(5){border-color:var(--orange);box-shadow:0 0 10px rgba(255,122,0,.45)}
+nav a:nth-child(6){border-color:var(--yellow);box-shadow:0 0 10px rgba(255,230,0,.35)}
+main{max-width:920px;margin:0 auto;padding:0 1rem 3rem}
+section{background:#000;border:4px solid var(--hotpink);border-radius:26px;padding:1.35rem 1.45rem;margin:1.5rem 0;box-shadow:0 0 16px rgba(255,20,147,.35)}
+section:nth-of-type(2){border-color:var(--blue);box-shadow:0 0 16px rgba(0,170,255,.35)}
+section:nth-of-type(3){border-color:var(--green);box-shadow:0 0 16px rgba(57,255,20,.28)}
+section:nth-of-type(4){border-color:var(--purple);box-shadow:0 0 16px rgba(160,32,240,.4)}
+section:nth-of-type(5){border-color:var(--orange);box-shadow:0 0 16px rgba(255,122,0,.35)}
+section:nth-of-type(6){border-color:var(--teal);box-shadow:0 0 16px rgba(0,229,199,.3)}
+section:nth-of-type(7){border-color:var(--yellow);box-shadow:0 0 16px rgba(255,230,0,.28)}
+section:nth-of-type(8){border-color:var(--blue);box-shadow:0 0 16px rgba(0,170,255,.35)}
+section:nth-of-type(9){border-color:var(--hotpink)}
+section:nth-of-type(10){border-color:var(--purple);box-shadow:0 0 16px rgba(160,32,240,.4)}
+h1,h2,h3{font-family:var(--display);font-weight:900;letter-spacing:.01em}
+h1{font-size:clamp(2.4rem,8vw,3.6rem);margin:.25rem 0;line-height:1.05;text-transform:uppercase;
+background:var(--rainbow);-webkit-background-clip:text;background-clip:text;color:#fff;-webkit-text-fill-color:transparent;
+filter:drop-shadow(2px 2px 0 rgba(0,0,0,.9)) drop-shadow(0 0 8px rgba(255,20,147,.35))}
+h2{font-size:clamp(1.9rem,6vw,2.6rem);margin:.15rem 0 .7rem;line-height:1.1;text-align:center;
+background:var(--rainbow);-webkit-background-clip:text;background-clip:text;color:#fff;-webkit-text-fill-color:transparent;
+filter:drop-shadow(0 0 7px rgba(255,20,147,.3))}
+h3{font-size:1.45rem;margin:1.15rem 0 .35rem;color:#fff;text-align:center}
+.tagline{font-size:1.25rem;font-weight:900;color:#fff}
+.menu-category{border:4px solid var(--hotpink);border-radius:24px;padding:1rem 1.2rem 1.2rem;margin:1.2rem 0;background:#000;box-shadow:0 0 14px rgba(255,20,147,.35)}
+.menu-category h3{font-size:clamp(1.7rem,6vw,2.3rem);margin:.2rem 0 .5rem;background:var(--rainbow);-webkit-background-clip:text;background-clip:text;color:#fff;-webkit-text-fill-color:transparent;filter:drop-shadow(0 0 7px rgba(255,20,147,.3))}
+.menu-cat-1{border-color:var(--blue);box-shadow:0 0 14px rgba(0,170,255,.35)}
+.menu-cat-2{border-color:var(--pink)}
+.menu-cat-3{border-color:var(--blue);box-shadow:0 0 14px rgba(0,170,255,.35)}
+.menu-cat-4{border-color:var(--green);box-shadow:0 0 14px rgba(57,255,20,.28)}
+.menu-cat-5{border-color:var(--purple);box-shadow:0 0 14px rgba(160,32,240,.4)}
+.menu-cat-6{border-color:var(--red);box-shadow:0 0 14px rgba(255,42,42,.35)}
+#menu-list td{font-size:1.18rem;padding:.55rem .2rem}
+#menu-list .note{font-size:1.35rem}
+#menu-list .footer-note{font-size:1.05rem}
+.custom-orders{border:4px solid var(--hotpink);border-radius:24px;padding:1rem 1.2rem 1.2rem;margin:1.2rem 0;background:#000;box-shadow:0 0 14px rgba(255,20,147,.35);text-align:center}
+.custom-orders h3{font-size:clamp(1.7rem,6vw,2.3rem);margin:.2rem 0 .5rem;background:var(--rainbow);-webkit-background-clip:text;background-clip:text;color:#fff;-webkit-text-fill-color:transparent;filter:drop-shadow(0 0 7px rgba(255,20,147,.3))}
+.custom-orders p{margin:.4rem 0}
+table{width:100%;border-collapse:collapse}
+td{padding:.38rem .2rem;border-bottom:3px dotted rgba(255,255,255,.55);color:#fff;font-weight:800}
+td.price{text-align:right;font-weight:900;white-space:nowrap;color:#ffe600}
+.note{font-weight:900;color:#39ff14;text-align:center;font-size:1.15rem}
+.footer-note{font-weight:800;text-align:center}
+.btn{display:inline-block;margin:.35rem .35rem .35rem 0;padding:.6rem 1.2rem;border-radius:999px;background:var(--rainbow);color:#000;text-decoration:none;font-family:var(--display);font-weight:900;border:3px solid #fff;box-shadow:0 0 12px rgba(255,20,147,.5)}
+.btn:hover{color:#000}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1rem}
+.item{border:3px solid var(--purple);border-radius:20px;padding:.9rem;background:#000}
+.item:nth-child(odd){border-color:var(--blue)}
+.item img{width:100%;height:auto;border-radius:14px}
+.event{border:3px solid var(--green);border-radius:20px;padding:.8rem 1rem;margin:.9rem 0;background:#000}
+.sold{opacity:.65}
+.badge{display:inline-block;font-size:.9rem;font-weight:900;padding:.15rem .75rem;border-radius:999px;background:var(--rainbow);color:#000;border:2px solid #fff}
+footer{text-align:center;padding:1.5rem 1rem 2.5rem;font-weight:900}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<img class="brand-arch" src="images/brand-arch.jpg" alt="A Crumb of Color: glowing rainbow arch with a chocolate-chip cookie at one end and a cloud at the other, from the Crumb of Color menu art">
+<h1>Crumb of Color</h1>
+<img class="brand-strip" src="images/brand-strip.jpg" alt="" aria-hidden="true">
+<p class="tagline">People first design. Community isn't found on a map, it's found in your heart. Let's make one big community, worldwide.</p>
+<img class="brand-strip" src="images/brand-strip.jpg" alt="" aria-hidden="true">
+</header>
+<nav aria-label="Site sections">
+<a href="#about">About</a><a href="#menu">Menu</a><a href="#events">Events</a>
+<a href="#catalog">Catalog</a><a href="#velveeta">Open Studio</a><a href="#vision">The Vision</a><a href="#contact">Contact</a>
+</nav>
+<main id="main">
+<section id="about">
+<img class="brand-strip" src="images/brand-strip.jpg" alt="" aria-hidden="true">
+<h2>Somewhere to belong</h2>
+<p>Accessibility removes barriers to participation. Acceptance removes the expectation that people must change themselves in order to participate.</p>
+<p>Crumb of Color is home-based in Camdenton, Missouri right now — no shop or business location yet. I bake, I make resin art and jewelry, plaster paint kits, plant propagations, and stitched work, and I'm working toward a permanent physical location where all of it can live within one shared community space.</p>
+</section>
+
+<section id="menu">
+<img class="brand-strip" src="images/brand-strip.jpg" alt="" aria-hidden="true">
+<h2>Menu</h2>
+<div id="menu-list">
+<div class="menu-category menu-cat-0">
+<h3>Cookies</h3>
+<p class="note">$3 each (4 inch) · $10 for 6 (2 inch)</p>
+<table>
+<tr><td>Caramel Chocolate Chip</td><td class="price"></td></tr>
+<tr><td>Gran&#x27;s Chocolate Sponge</td><td class="price"></td></tr>
+<tr><td>Not-Your-Daughter&#x27;s-Samoas</td><td class="price"></td></tr>
+<tr><td>S&#x27;Mores Grahams</td><td class="price"></td></tr>
+</table>
+</div>
+<div class="menu-category menu-cat-1">
+<h3>9&quot; Pies</h3>
+<table>
+<tr><td>Cherry Lemonade Pie</td><td class="price">$15</td></tr>
+<tr><td>Peaches &amp; Cream Pie</td><td class="price">$15</td></tr>
+<tr><td>Chocolate Strawberry Pie</td><td class="price">$15</td></tr>
+<tr><td>Caramel Apple Pie</td><td class="price">$15</td></tr>
+</table>
+</div>
+<div class="menu-category menu-cat-2">
+<h3>Deep Fried Turnovers</h3>
+<table>
+<tr><td>Lavender Honey</td><td class="price">$6</td></tr>
+<tr><td>Raspberry Almond</td><td class="price">$6</td></tr>
+<tr><td>Blackberry Goat Cheese</td><td class="price">$6</td></tr>
+<tr><td>Coconut Mango</td><td class="price">$6</td></tr>
+</table>
+</div>
+<div class="menu-category menu-cat-3">
+<h3>Quick Breads</h3>
+<table>
+<tr><td>Strawberry Banana</td><td class="price">$8</td></tr>
+<tr><td>Maple Peach</td><td class="price">$9</td></tr>
+<tr><td>Triple Chocolate</td><td class="price">$10</td></tr>
+<tr><td>Pistachio Caramel</td><td class="price">$12</td></tr>
+</table>
+</div>
+<div class="menu-category menu-cat-4">
+<h3>Sourdough</h3>
+<table>
+<tr><td>Plain</td><td class="price">$9</td></tr>
+<tr><td>Bacon / Jalapeño / Cheddar</td><td class="price">$14</td></tr>
+<tr><td>S&#x27;mores</td><td class="price">$13</td></tr>
+<tr><td>Rosemary / Gruyère / Caramelized Onion</td><td class="price">$14</td></tr>
+</table>
+</div>
+<div class="menu-category menu-cat-5">
+<h3>Yeast Breads</h3>
+<table>
+<tr><td>Plain White</td><td class="price">$7</td></tr>
+<tr><td>Italian Herb</td><td class="price">$8</td></tr>
+<tr><td>Chocolate Orange</td><td class="price">$10</td></tr>
+<tr><td>Hawaiian</td><td class="price">$9</td></tr>
+</table>
+</div>
+<div class="menu-category menu-cat-6">
+<h3>Rolls</h3>
+<p class="note">6 per order · 10% off 12</p>
+<table>
+<tr><td>Standard Dinner</td><td class="price">$6 / 6</td></tr>
+<tr><td>Hawaiian</td><td class="price">$7 / 6</td></tr>
+<tr><td>Braided Sweet</td><td class="price">$8 / 6</td></tr>
+<tr><td>Rose-Shaped Havarti / Dill / Bacon</td><td class="price">$10 / 6</td></tr>
+</table>
+</div>
+</div>
+<div class="custom-orders">
+<h3>Custom Orders Welcome</h3>
+<p>Have something specific in mind? I'm happy to make custom cookies, pies, breads, and specialty orders. Pricing varies based on ingredients, size, and complexity. Call or text <a href="tel:+15737469052">573-746-9052</a>.</p>
+</div>
+</section>
+
+<section id="events">
+<img class="brand-strip" src="images/brand-strip.jpg" alt="" aria-hidden="true">
+<h2>Events</h2>
+<p>Events I host and vendor events I'm joining will be listed here.</p>
+<div id="events-list"><p>Loading events…</p></div>
+</section>
+
+<section id="catalog">
+<img class="brand-strip" src="images/brand-strip.jpg" alt="" aria-hidden="true">
+<h2>Catalog</h2>
+<p>Handmade pieces, organized by category — resin, couture hand and body creams, plaster paint kits, jewelry, and more as I add them. Pieces come and go as they're made and sold — check back for what's available.</p>
+<div id="catalog-list"><p>Loading catalog…</p></div>
+</section>
+
+<section id="velveeta">
+<img class="brand-strip" src="images/brand-strip.jpg" alt="" aria-hidden="true">
+<h2>Open Studio Sessions with Velveeta Bohemme</h2>
+<p>Velveeta Bohemme, artist and host of Open Studio Sessions, creates live online. Come watch art happen, ask questions, and be part of the studio from wherever you are.</p>
+<a class="btn" href="https://facebook.com/61562656752932">Facebook</a>
+<a class="btn alt" href="https://www.instagram.com/crumbofcolor/">Instagram @crumbofcolor</a>
+<a class="btn alt2" href="https://www.tiktok.com/@red_headed_devil">TikTok @red_headed_devil</a>
+</section>
+
+<section id="instruction">
+<img class="brand-strip" src="images/brand-strip.jpg" alt="" aria-hidden="true">
+<h2>One-on-One Instruction</h2>
+<p>I do one-on-one instruction on occasion: standard baking, gourmet baking, and stovetop cooking — pastry, gourmet cookies, homemade candy, cultured and fermented foods, and breads. If I can't confidently teach it immediately, I'll learn how, then help you learn.</p>
+<p>Call or text <a href="tel:+15737469052">573-746-9052</a>.</p>
+</section>
+
+<section id="dream">
+<img class="brand-strip" src="images/brand-strip.jpg" alt="" aria-hidden="true">
+<h2>Big Community Dream Machine</h2>
+<p>Help me buy this machine and I can make you something amazing.</p>
+<p>It's a fully upgraded sewing, quilting, and embroidery machine — a $20,000 piece of equipment listed for $6,500. It projects your design onto the fabric in full color before a single stitch, so what you see is exactly what you get. The embroidery field is over 10 by 16 inches, big enough for the back of a jacket, a quilt block, a pillowcase, the leg of your jeans — in one go, no piecing it together.</p>
+<p>Your artwork, your kid's drawing, your logo, that design you've had in your head for years — draw it, scan it, upload it, and this machine turns it into embroidery. Custom jeans. Custom pillowcases. Quilts that don't look like anybody else's. Hundreds of built-in designs if you want to pick instead of draw, edge-to-edge quilting, and the workspace to handle a full-size quilt.</p>
+<p>That's the deal: you help bring it home, and it goes to work for you. And every year, a completely customized quilt for a family in need, with smaller blankets donated to the homeless shelter and hospital — because that's what it's for, too.</p>
+<p>Sharing helps as much as donating.</p>
+<a class="btn" href="https://gofund.me/29274e37b">Share or donate on GoFundMe</a>
+</section>
+
+<section id="vision">
+<img class="brand-strip" src="images/brand-strip.jpg" alt="" aria-hidden="true">
+<h2>The Vision</h2>
+<p class="note">This is where we're headed — it doesn't exist yet, and that's exactly why I'm telling you about it.</p>
+<p>Crumb of Color is home-based right now. The goal is a permanent home of its own: a real place, within one shared community space, where people have somewhere to belong. Not somewhere you have to earn your way into. Not somewhere you have to perform, mask, spend big, or be anybody other than who you are.</p>
+<p>Accessibility removes barriers to participation. Acceptance removes the expectation that people must change themselves in order to participate. That's the whole design — people first design. The money serves the mission, not the other way around.</p>
+<p>Here's the future I'm envisioning:</p>
+<p><strong>An open creative studio</strong> anyone can walk into for free, paying only for the materials they use — paint, resin, fiber, jewelry-making, kits to take home. Creativity without a cover charge, and reserved complimentary spaces for those who might otherwise be unable to participate.</p>
+<p><strong>Kids, welcomed as they are.</strong> Little Crumbs for the littlest ones with their grown-ups, and an after-school Color Club where school-aged kids get art, science, snacks, strategy games, and room to be themselves — enrichment designed to bring meaningful enrichment together in one place and ease the pressure on families.</p>
+<p><strong>Adults, too.</strong> Evening gatherings, workshops, and chess for every level — a third place that isn't a bar, isn't expensive, and doesn't require you to already know how to do the thing before you're allowed to try it.</p>
+<p><strong>Artisan cottage baking and community food</strong> at the heart of it — fresh bread and treats, and a community soup pot so a warm meal is just there when somebody needs one. No proof of hardship. No explanation. Just food.</p>
+<p><strong>A living, breathing place.</strong> Rescue animals who live there as companions, gardens and plants growing inside and out, a Hamster Wall built for one very important artist, and The Sea Monkees — a tiny underwater concert stage where brine shrimp perform and everybody learns something. The environment itself becomes the teacher.</p>
+<p><strong>And a bridge for animals who need homes.</strong> Partnerships with rescues and shelters to introduce the overlooked ones — seniors, big dogs, bonded pairs, animals with special needs — to the people who will love them permanently, with honest education about what that care really takes.</p>
+<p>Community isn't found on a map, it's found in your heart. Let's make one big community, worldwide — and give it a home.</p>
+<h3>How you can help build it, right now</h3>
+<p>Every order, share, and dollar moves this from vision to address:</p>
+<p><strong>Share or donate</strong> to the Big Community Dream Machine — sharing helps as much as donating.<br>
+<strong>Buy from the menu or the catalog</strong> — custom orders welcome, and every purchase is a brick.<br>
+<strong>Come to events</strong> I host and vendor events I join — bring a friend who needs somewhere to belong.<br>
+<strong>Follow and share</strong> on Facebook, Instagram, and TikTok — the bigger the community, the faster the doors open.</p>
+<a class="btn" href="https://gofund.me/29274e37b">Share or donate on GoFundMe</a>
+<a class="btn" href="#menu">See the menu</a>
+<a class="btn" href="#events">See events</a>
+</section>
+
+<section id="boe">
+<img class="brand-strip" src="images/brand-strip.jpg" alt="" aria-hidden="true">
+<h2>Business Outcome Engineering</h2>
+<p>Crumb of Color is being developed as the first full-scale implementation of Business Outcome Engineering, a business remediation and design firm founded on the principle of people-first design. It is intended to demonstrate, through measurable operational and financial outcomes, that profitability, resource efficiency, accessibility and community well-being can reinforce one another.</p>
+</section>
+
+<section id="contact">
+<img class="brand-strip" src="images/brand-strip.jpg" alt="" aria-hidden="true">
+<h2>Contact</h2>
+<p>Crumb of Color · Camdenton, Missouri · home-based, custom orders welcome</p>
+<p>Call or text: <a href="tel:+15737469052">573-746-9052</a></p>
+<a class="btn" href="https://facebook.com/61562656752932">Facebook</a>
+<a class="btn alt" href="https://www.instagram.com/crumbofcolor/">Instagram</a>
+<a class="btn alt2" href="https://www.tiktok.com/@red_headed_devil">TikTok</a>
+</section>
+</main>
+<footer><img class="brand-custom" src="images/brand-custom.jpg" alt="Custom Orders Welcome, in rainbow lettering with hearts and sparkles, from the Crumb of Color menu art"><p>Crumb of Color — people first design. The money serves the mission, not the other way around.</p></footer>
+<script>
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function load(path,fn,fail){fetch(path).then(function(r){if(!r.ok)throw 0;return r.json()}).then(fn).catch(fail)}
+function renderMenu(d){
+  var h='';
+  (d.categories||[]).forEach(function(c,idx){
+    h+='<div class="menu-category menu-cat-'+(idx%7)+'">';
+    h+='<h3>'+esc(c.name)+'</h3>';
+    if(c.note)h+='<p class="note">'+esc(c.note)+'</p>';
+    h+='<table>';
+    (c.items||[]).forEach(function(i){h+='<tr><td>'+esc(i.name)+'</td><td class="price">'+esc(i.price)+'</td></tr>'});
+    h+='</table>';
+    if(c.footer)h+='<p class="footer-note">'+esc(c.footer)+'</p>';
+    h+='</div>';
+  });
+  if(h)document.getElementById('menu-list').innerHTML=h;
+}
+load('data/menu.json',renderMenu,function(){/* keep inline menu already on page */});
+load('data/events.json',function(d){
+  var ev=(d.events||[]).slice().sort(function(a,b){return String(a.date).localeCompare(String(b.date))});
+  if(!ev.length){document.getElementById('events-list').innerHTML='<p>No events on the calendar right now — check back soon.</p>';return}
+  var h='';
+  ev.forEach(function(e){
+    h+='<div class="event"><span class="badge">'+(e.type==='vendor'?'Vendor event':'Hosted by Crumb of Color')+'</span>';
+    h+='<h3>'+esc(e.title)+'</h3>';
+    var when=[e.date,e.time].filter(Boolean).join(' · ');
+    if(when)h+='<p><strong>'+esc(when)+'</strong></p>';
+    if(e.location)h+='<p>'+esc(e.location)+'</p>';
+    if(e.description)h+='<p>'+esc(e.description)+'</p>';
+    if(e.link)h+='<p><a href="'+esc(e.link)+'">Event details</a></p>';
+    h+='</div>';
+  });
+  document.getElementById('events-list').innerHTML=h;
+},function(){document.getElementById('events-list').innerHTML='<p>No events on the calendar right now — check back soon.</p>'});
+load('data/catalog.json',function(d){
+  var items=d.items||[];
+  if(!items.length){document.getElementById('catalog-list').innerHTML='<p>New pieces are on the way — check back soon, or message me about a custom piece.</p>';return}
+  var order=['Resin','Couture Hand & Body Creams','Plaster Paint Kits','Jewelry','Other'];
+  var groups={};
+  items.forEach(function(i){var c=i.category||'Other';(groups[c]=groups[c]||[]).push(i)});
+  var cats=order.filter(function(c){return groups[c]}).concat(Object.keys(groups).filter(function(c){return order.indexOf(c)<0}));
+  var h='';
+  cats.forEach(function(c){
+    h+='<h3>'+esc(c)+'</h3><div class="grid">';
+    groups[c].forEach(function(i){
+      h+='<div class="item'+(i.available===false?' sold':'')+'">';
+      if(i.photo)h+='<img src="'+esc(i.photo)+'" alt="'+esc(i.name)+'">';
+      h+='<h3>'+esc(i.name)+'</h3>';
+      if(i.price)h+='<p class="note">'+esc(i.price)+(i.available===false?' — sold':'')+'</p>';
+      if(i.description)h+='<p>'+esc(i.description)+'</p>';
+      h+='</div>';
+    });
+    h+='</div>';
+  });
+  document.getElementById('catalog-list').innerHTML=h;
+},function(){document.getElementById('catalog-list').innerHTML='<p>New pieces are on the way — check back soon.</p>'});
+</script>
+</body>
+</html>
